@@ -1,0 +1,19 @@
+########################################################################
+## Configuration File for Installing or Downloading R2025b MathWorks Products
+########################################################################
+##
+## Use this file to configure the installation or download of MathWorks
+## products and support packages from the command line using the
+## MATLAB Package Manager (mpm).
+##
+## Refer to the following repository for list of all sample input files for different MATLAB releases
+## https://github.com/mathworks-ref-arch/matlab-dockerfile/tree/main/mpm-input-files
+##
+## This input file uses the file from the above repository and is shortened to just contain required information for configuring JSON_Mapper
+##
+
+# updateLevel=0
+
+product.MATLAB
+
+?checksum=UjIwMjVi
